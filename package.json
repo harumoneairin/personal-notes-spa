@@ -1,0 +1,22 @@
+{
+  "name": "pastel-personal-notes-spa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Catatan Pastel - Pastel Personal Notes Single Page Application",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.1.2",
+    "vite": "^8.3.4"
+  },
+  "dependencies": {
+    "html-react-parser": "^6.1.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.4"
+  }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Pastel Gradient -->
+    <linearGradient id="pastelGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8455ef"/>
+      <stop offset="50%" stop-color="#fc79bd"/>
+      <stop offset="100%" stop-color="#e9ddff"/>
+    </linearGradient>
+
+    <!-- Soft Drop Shadow for Notepad -->
+    <filter id="softShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#3d156d" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#pastelGrad)"/>
+
+  <!-- Notepad Paper -->
+  <rect x="115" y="95" width="282" height="322" rx="36" fill="#ffffff" filter="url(#softShadow)"/>
+
+  <!-- Bookmark Ribbon -->
+  <path d="M 155 95 L 200 95 L 200 180 L 177.5 162 L 155 180 Z" fill="#f45aa0"/>
+
+  <!-- Short header line -->
+  <rect x="270" y="130" width="90" height="18" rx="9" fill="#8455ef"/>
+
+  <!-- Note Content Lines -->
+  <rect x="155" y="215" width="202" height="18" rx="9" fill="#8455ef" fill-opacity="0.75"/>
+  <rect x="155" y="260" width="202" height="18" rx="9" fill="#8455ef" fill-opacity="0.75"/>
+  <rect x="155" y="305" width="202" height="18" rx="9" fill="#8455ef" fill-opacity="0.75"/>
+  <rect x="155" y="350" width="135" height="18" rx="9" fill="#8455ef" fill-opacity="0.75"/>
+
+  <!-- Auto Awesome Magic Sparkle 1 (Large) -->
+  <path d="M 400 95 Q 400 135 440 135 Q 400 135 400 175 Q 400 135 360 135 Q 400 135 400 95 Z" fill="#ffffff"/>
+  <!-- Auto Awesome Magic Sparkle 2 (Small) -->
+  <path d="M 430 190 Q 430 208 448 208 Q 430 208 430 226 Q 430 208 412 208 Q 430 208 430 190 Z" fill="#ffffff" fill-opacity="0.9"/>
+</svg>
+

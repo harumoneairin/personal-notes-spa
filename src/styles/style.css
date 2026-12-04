@@ -1,0 +1,423 @@
+:root {
+  --color-primary: #6b38d4;
+  --color-primary-container: #8455ef;
+  --color-primary-fixed: #e9ddff;
+  --color-primary-fixed-dim: #d0bcff;
+  --color-secondary: #a43073;
+  --color-secondary-container: #fc79bd;
+  --color-secondary-fixed: #ffd8e7;
+  --color-secondary-fixed-dim: #ffafd3;
+  --color-surface: #f8f9ff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-high: #dce9ff;
+  --color-surface-container-highest: #d3e4fe;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #494454;
+  --color-outline: #7b7486;
+  --color-outline-variant: #cbc3d7;
+}
+
+.dark {
+  --color-surface: #100d20;
+  --color-surface-container-low: #18142e;
+  --color-surface-container: #1f1a3a;
+  --color-surface-container-high: #272147;
+  --color-surface-container-highest: #302956;
+  --color-surface-container-lowest: #131024;
+  --color-on-surface: #f5f2fd;
+  --color-on-surface-variant: #c0b8d4;
+  --color-outline: #8c82a5;
+  --color-outline-variant: #3a3254;
+}
+
+/* ==========================================================================
+   Comprehensive Dark Mode Palette & Overrides
+   ========================================================================== */
+html.dark,
+html.dark body,
+html.dark #root,
+.dark,
+.dark body,
+.dark #root,
+.dark .bg-background,
+.dark [class*="bg-background"] {
+  background-color: #0b0914 !important;
+  color: #f5f2fd !important;
+}
+
+/* Card, containers, & surfaces in dark mode */
+.dark .bg-surface-container-lowest,
+.dark [class*="bg-surface-container-lowest"] {
+  background-color: #141126 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #f5f2fd !important;
+}
+
+.dark .bg-surface-container-low,
+.dark [class*="bg-surface-container-low"] {
+  background-color: #1a1630 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #f5f2fd !important;
+}
+
+.dark .bg-surface-container,
+.dark [class*="bg-surface-container/"] {
+  background-color: #211c3c !important;
+  color: #f5f2fd !important;
+}
+
+.dark .bg-surface-container-high,
+.dark [class*="bg-surface-container-high"] {
+  background-color: #282247 !important;
+  color: #f5f2fd !important;
+}
+
+/* Note cards in dark mode */
+.dark .note-card,
+.dark article.note-card {
+  background-color: #151229 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 10px 28px -4px rgba(0, 0, 0, 0.6) !important;
+  color: #f5f2fd !important;
+}
+
+.dark .note-card:hover,
+.dark article.note-card:hover {
+  background-color: #1c1736 !important;
+  border-color: rgba(167, 139, 250, 0.45) !important;
+  box-shadow: 0 18px 40px -6px rgba(0, 0, 0, 0.8), 0 0 25px rgba(132, 85, 239, 0.18) !important;
+}
+
+/* Note theme variations in dark mode */
+.dark .theme-lavender {
+  background: #151229 !important;
+  border-color: rgba(167, 139, 250, 0.25) !important;
+}
+.dark .theme-lavender:hover {
+  background: #1c1736 !important;
+  border-color: rgba(167, 139, 250, 0.55) !important;
+}
+
+.dark .theme-blush {
+  background: #191224 !important;
+  border-color: rgba(244, 114, 182, 0.25) !important;
+}
+.dark .theme-blush:hover {
+  background: #231630 !important;
+  border-color: rgba(244, 114, 182, 0.55) !important;
+}
+
+.dark .theme-mint {
+  background: #101a1c !important;
+  border-color: rgba(52, 211, 153, 0.25) !important;
+}
+.dark .theme-mint:hover {
+  background: #152427 !important;
+  border-color: rgba(52, 211, 153, 0.55) !important;
+}
+
+.dark .theme-peach {
+  background: #1b1517 !important;
+  border-color: rgba(251, 146, 60, 0.25) !important;
+}
+.dark .theme-peach:hover {
+  background: #251a20 !important;
+  border-color: rgba(251, 146, 60, 0.55) !important;
+}
+
+.dark .theme-sky {
+  background: #111628 !important;
+  border-color: rgba(96, 165, 250, 0.25) !important;
+}
+.dark .theme-sky:hover {
+  background: #161e38 !important;
+  border-color: rgba(96, 165, 250, 0.55) !important;
+}
+
+.dark .theme-rose {
+  background: #1b1219 !important;
+  border-color: rgba(251, 113, 133, 0.25) !important;
+}
+.dark .theme-rose:hover {
+  background: #251623 !important;
+  border-color: rgba(251, 113, 133, 0.55) !important;
+}
+
+/* Detail page article in dark mode */
+.dark .detail-page {
+  background: #141126 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Card Action Footer Bar in dark mode */
+.dark .note-item__action {
+  background-color: rgba(14, 11, 26, 0.75) !important;
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Text in dark mode */
+.dark .text-on-surface,
+.dark .detail-page__title,
+.dark .note-item__title,
+.dark h1,
+.dark h2,
+.dark h3 {
+  color: #f5f2fd !important;
+}
+
+.dark .text-on-surface-variant,
+.dark .detail-page__body,
+.dark .note-item__body {
+  color: #c0b8d4 !important;
+}
+
+.dark .text-outline,
+.dark .note-item__createdAt,
+.dark .detail-page__createdAt {
+  color: #8c82a5 !important;
+}
+
+/* Inputs & Form Controls in dark mode */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #161229 !important;
+  color: #f5f2fd !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+  background-color: #1d1836 !important;
+  border-color: #8455ef !important;
+  box-shadow: 0 0 0 3px rgba(132, 85, 239, 0.35) !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #796f92 !important;
+}
+
+/* Ambient Blooms softer in dark mode */
+.dark .ambient-bloom-1,
+.dark .ambient-bloom-2 {
+  opacity: 0.12 !important;
+}
+
+/* Global Navbar in dark mode */
+.dark header {
+  background-color: rgba(18, 15, 34, 0.92) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Delete Modal in dark mode */
+.dark .modal-content,
+.dark .fixed .bg-surface-container-lowest {
+  background-color: #151226 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.45);
+}
+
+/* Ambient Floating Blooms */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-12px) scale(1.03);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(14px) scale(0.97);
+  }
+}
+
+.ambient-bloom-1 {
+  animation: floatSlow 14s ease-in-out infinite;
+}
+
+.ambient-bloom-2 {
+  animation: floatReverse 18s ease-in-out infinite;
+}
+
+/* Note Cards Soft Glow & Micro-interactions */
+.note-card {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.28s ease,
+              background-color 0.25s ease,
+              border-color 0.25s ease;
+  will-change: transform, box-shadow;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Light Mode Card Theme Variations */
+.theme-lavender {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(208, 188, 255, 0.45);
+}
+.theme-lavender:hover {
+  background: rgba(246, 243, 255, 0.95);
+  border-color: rgba(167, 139, 250, 0.6);
+  box-shadow: 0 16px 36px -6px rgba(167, 139, 250, 0.22);
+}
+
+.theme-blush {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 216, 231, 0.6);
+}
+.theme-blush:hover {
+  background: rgba(255, 245, 249, 0.95);
+  border-color: rgba(244, 114, 182, 0.5);
+  box-shadow: 0 16px 36px -6px rgba(244, 114, 182, 0.2);
+}
+
+.theme-mint {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(212, 244, 226, 0.7);
+}
+.theme-mint:hover {
+  background: rgba(242, 250, 245, 0.95);
+  border-color: rgba(74, 222, 128, 0.5);
+  box-shadow: 0 16px 36px -6px rgba(52, 211, 153, 0.18);
+}
+
+.theme-peach {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 228, 214, 0.7);
+}
+.theme-peach:hover {
+  background: rgba(255, 247, 242, 0.95);
+  border-color: rgba(251, 146, 60, 0.45);
+  box-shadow: 0 16px 36px -6px rgba(251, 146, 60, 0.18);
+}
+
+.theme-sky {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(211, 228, 254, 0.65);
+}
+.theme-sky:hover {
+  background: rgba(242, 247, 255, 0.95);
+  border-color: rgba(96, 165, 250, 0.5);
+  box-shadow: 0 16px 36px -6px rgba(96, 165, 250, 0.18);
+}
+
+.theme-rose {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 218, 220, 0.6);
+}
+.theme-rose:hover {
+  background: rgba(255, 241, 242, 0.95);
+  border-color: rgba(251, 113, 133, 0.5);
+  box-shadow: 0 16px 36px -6px rgba(251, 113, 133, 0.2);
+}
+
+/* Category Pills Rail Smooth Scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Modal Animations */
+.modal-backdrop {
+  transition: opacity 0.25s ease;
+}
+.modal-content {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+
+.modal-open .modal-backdrop {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-open .modal-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Toast Container */
+#toastNotification {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+}
+
+/* Glassmorphism Navigation Indicator */
+.nav-pill-active {
+  background: #8455ef;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(132, 85, 239, 0.35);
+}
+
+.add-new-page__input__body {
+  word-break: break-word;
+  white-space: pre-wrap;
+  outline: none;
+}
+
+.add-new-page__input__body[contenteditable]:empty::before,
+.add-new-page__input__body[contenteditable]:has(> br:only-child)::before,
+[contenteditable][data-placeholder]:empty:before {
+  content: attr(data-placeholder);
+  color: #7b7486;
+  opacity: 0.7;
+  pointer-events: none;
+  cursor: text;
+  display: block;
+}
+
+.note-input__body:focus {
+  outline: none;
+}
+
+.note-input__body p,
+.detail-page__body p {
+  margin-bottom: 0.75rem;
+}
+
+.note-input__body p:last-child,
+.detail-page__body p:last-child {
+  margin-bottom: 0;
+}
+
+.note-input__body ul,
+.detail-page__body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.note-input__body ol,
+.detail-page__body ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
